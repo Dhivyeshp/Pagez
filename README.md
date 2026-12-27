@@ -1,20 +1,52 @@
-# Expo Router Example
+# pagez
 
-Use [`expo-router`](https://docs.expo.dev/router/introduction/) to build native navigation using files in the `app/` directory.
+**For avid readers and storytellers.** A mobile app to read books, talk about them, and follow the people who write them.
 
-## 🚀 How to use
+<p align="center">
+  <a href="docs/demo.mp4"><img src="docs/demo.webp" alt="pagez demo: a bookshelf, a reader, a book community and an author dashboard" width="100%"></a>
+  <br><sub><a href="docs/demo.mp4">Watch with sound</a></sub>
+</p>
 
-```sh
-npx create-expo-app -e with-router
+<sub>The books and posts in the video are made up.</sub>
+
+## For readers
+
+- **Home:** pick up where you left off, see what's trending
+- **Reader:** page through a book with your place in the chapter always visible
+- **Library and reading lists:** keep your books organized
+- **Communities:** posts and discussion for each book
+- **Search:** find books and filter the results
+
+## For authors
+
+- **Dashboard:** an engagement score, readers, likes and comments
+- **Books and notes:** manage your work and share notes with readers
+- **Community:** talk to the people reading you
+
+> [!NOTE]
+> This is the app's front end. The screens and navigation work, and the content is sample data. There's no backend yet.
+
+## Run it
+
+```bash
+git clone https://github.com/Dhivyeshp/Pagez.git
+cd Pagez
+npm install
+npm start
 ```
 
-## Deploy
+Scan the QR code with Expo Go, or press `i`, `a` or `w` for iOS, Android or the browser.
 
-Deploy on all platforms with Expo Application Services (EAS).
+## Where things live
 
-- Deploy the website: `npx eas-cli deploy` — [Learn more](https://docs.expo.dev/eas/hosting/get-started/)
-- Deploy on iOS and Android using: `npx eas-cli build` — [Learn more](https://expo.dev/eas)
+```
+app/(auth)/        sign-up, login and phone verification
+app/author/        everything on the author side
+app/profile/       your profile, and becoming an author
+app/search/        search and filters
+app/reader.tsx     the reader
+src/components/    shared pieces
+src/constants/     colors, fonts and sizes
+```
 
-## 📝 Notes
-
-- [Expo Router: Docs](https://docs.expo.dev/router/introduction/)
+Built with React Native, Expo Router and TypeScript.
